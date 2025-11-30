@@ -1,0 +1,10 @@
+packages:
+  - apps/*
+  - packages/*
+catalog:
+  "@orpc/server": ^1.10.0
+  "@orpc/client": ^1.10.0
+  "@orpc/openapi": ^1.10.0
+  "@orpc/zod": ^1.10.0
+  "@prisma/client": ^7.0.0
+  dotenv: ^17.2.2
